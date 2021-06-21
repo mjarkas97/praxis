@@ -1,0 +1,38 @@
+<div class="home card col-12">
+
+  <div class="home-row row">
+
+    <div class="col-12 col-md-4">
+
+      <div class="list-group" id="list-tab" role="tablist">
+
+        <a class="list-group-item list-group-item-action active" id="list-praxis-list"         data-toggle="list" href="#list-praxis"         role="tab" aria-controls="praxis">Praxis</a>
+        <a class="list-group-item list-group-item-action"        id="list-leistungen-list"     data-toggle="list" href="#list-leistungen"     role="tab" aria-controls="leistungen">Leistungen</a>
+        <a class="list-group-item list-group-item-action"        id="list-kontakt-list"        data-toggle="list" href="#list-kontakt"        role="tab" aria-controls="kontakt">Kontakt</a>
+        <a class="list-group-item list-group-item-action"        id="list-datenschutz-list"    data-toggle="list" href="#list-datenschutz"    role="tab" aria-controls="datenschutz">Datenschutz</a>
+        <a class="list-group-item list-group-item-action"        id="list-sonderprogramm-list" data-toggle="list" href="#list-sonderprogramm" role="tab" aria-controls="sonderprogramm">Sonderprogramm</a>
+        <a class="list-group-item list-group-item-action"        id="list-impressum-list"      data-toggle="list" href="#list-impressum"      role="tab" aria-controls="impressum">Impressum</a>
+
+      </div>
+
+    </div>
+
+    <div class="col-12 col-md-8">
+
+      <div class="tab-content" id="nav-tabContent">
+
+        <div class="tab-pane fade show active" id="list-praxis"         role="tabpanel" aria-labelledby="list-praxis-list">{{> praxis}}</div>
+        <div class="tab-pane fade"             id="list-leistungen"     role="tabpanel" aria-labelledby="list-leistungen-list">{{>leistungen}}</div>
+        <div class="tab-pane fade"             id="list-kontakt"        role="tabpanel" aria-labelledby="list-kontakt-list">{{>kontakt}}</div>
+        <div class="tab-pane fade"             id="list-datenschutz"    role="tabpanel" aria-labelledby="list-datenschutz-list">{{>datenschutz}}</div>
+        <div class="tab-pane fade"             id="list-sonderprogramm" role="tabpanel" aria-labelledby="list-sonderprogramm-list">{{>sonderprogramm}}</div>
+        <div class="tab-pane fade"             id="list-impressum"      role="tabpanel" aria-labelledby="list-impressum-list">{{>impressum}}</div>
+     
+      </div>
+
+    </div>
+  
+  </div>
+
+</div>
+

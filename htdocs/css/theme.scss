@@ -1,0 +1,85 @@
+
+a.bg-primary {
+    background-color: $primary !important;
+
+    &:hover {
+        background-color: $primary-hover !important;
+    }
+}
+
+a.text-primary {
+    color: $primary !important;
+
+    &:hover {
+        color: $primary-hover !important;
+    }
+}
+
+.alert-primary {
+    
+    color: $primary !important;
+    background-color: lighten($primary, 50) !important;
+    border-color:     lighten($primary, 30) !important;
+}
+
+.alert-danger {
+    border-radius: 0;
+    border: $alert-danger-border;
+    &:hover{
+        background-color: darken($alert-danger-background, 5) !important;
+    }
+}
+
+.border-primary {
+    border-color: $primary !important;
+}
+
+.bmi-stripe {
+    background-color: $primary !important;
+    background-image: linear-gradient(to right, $yellow, $green 40%, $red 80%);
+    height: 10px;
+
+    .bmi-stripe-pointer {
+       position :relative;
+        
+       > svg {
+       
+        position: absolute;
+
+        }
+    }
+}
+
+.underline-primary {
+    border-bottom: 2px solid $primary;
+    border-width: 5px;
+}
+
+/*
+ * Res set Bootstrap Styles
+*/
+.card {
+    padding: 2.5rem;
+    border-radius: 0;
+    box-shadow: $box-shadow;
+}
+
+.btn {
+    border-radius: 0;
+    height: 32px;
+    padding: 0.3em 0.8em;
+    line-height: 1.2;
+    color: $white !important;
+}
+
+.btn-primary {
+    
+    background-color: $primary;
+    border-color: $primary;
+
+    &:hover {
+        background-color: $primary-hover;
+        border-color: $primary-hover;
+    }
+
+}

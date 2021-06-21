@@ -1,0 +1,53 @@
+
+<div class="patient-daten d-flex flex-column my-5">
+
+    <div class="d-flex flex-row justify-content-between">
+    
+        {{#entries_names}}
+            <div class="w-100 text-center">{{{.}}}</div>
+        {{/entries_names}}
+    
+    </div>
+
+    <form id="update_entry" action="/classes/update_entry.php?e_id={{entry_id}}" method="post">
+
+        {{#entries}}
+
+            <div class="patient-daten_entry d-flex px-0 flex-row justify-content-between">
+
+            {{#isInEditModus}}
+
+                <input class="patient-daten_entry_edit text-center mx-2" name="date" type="text" value="{{#date}}{{{.}}}{{/date}}{{^date}}2021-05-20{{/date}}" />
+                <input class="patient-daten_entry_edit text-center mx-2" name="weight" type="text" value="{{#weight}}{{{.}}}{{/weight}}{{^weight}}64{{/weight}}" />
+                <input class="patient-daten_entry_edit text-center mx-2" name="bloodpressure_systolic" type="text" value="{{#bloodpressure_systolic}}{{{.}}}{{/bloodpressure_systolic}}{{^bloodpressure_systolic}}114{{/bloodpressure_systolic}}" />
+                <input class="patient-daten_entry_edit text-center mx-2" name="bloodpressure_diastolic" type="text" value="{{#bloodpressure_diastolic}}{{{.}}}{{/bloodpressure_diastolic}}{{^bloodpressure_diastolic}}75{{/bloodpressure_diastolic}}" />
+                <input class="patient-daten_entry_edit text-center mx-2" name="puls" type="text" value="{{#puls}}{{{.}}}{{/puls}}{{^puls}}125{{/puls}}" />
+                <input class="patient-daten_entry_edit text-center mx-2" name="status" type="text" value="{{#status}}{{{.}}}{{/status}}{{^status}}mittelmäßig{{/status}}" />
+                <input  class="patient-daten_entry_edit text-center mx-2" name="bmi" type="text" value="{{#bmi}}{{{.}}}{{/bmi}}{{^bmi}}0.0{{/bmi}}" />
+
+
+            
+            {{/isInEditModus}}
+
+
+            {{^isInEditModus}}
+
+                <div class="w-100 text-center">{{date}}</div>
+                <div class="w-100 text-center">{{weight}}</div>
+                <div class="w-100 text-center">{{bloodpressure_systolic}}</div>
+                <div class="w-100 text-center">{{bloodpressure_diastolic}}</div>
+                <div class="w-100 text-center">{{puls}}</div>
+                <div class="w-100 text-center">{{status}}</div>
+                <div class="w-100 text-center">{{bmi}}</div>
+
+            {{/isInEditModus}}
+
+            </div>
+            
+        {{/entries}}
+
+        <input class="d-none" name="uid" type="text" value="{{patient_id}}" />
+
+    </form>
+
+</div>

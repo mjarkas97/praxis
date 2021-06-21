@@ -1,0 +1,92 @@
+.account {
+
+
+
+	.account-title {
+		padding: 1.25rem;
+	}
+
+	.account-icon {
+		width: 23px;
+		height:23px;
+	}
+	
+	.account-profil {
+
+		
+		.patient-daten {
+			
+			margin-top: 1em;
+			
+			.patient-daten_entry {
+				
+				padding: .5em;
+				
+				&:hover {
+					background-color: darken($border-color, 5) !important;
+				}
+				
+				&:last-child{
+					margin-bottom: 1em;
+				}
+
+				.patient-daten_entry_edit {
+					overflow: hidden;
+				}
+			}
+		
+			.patient-daten_entry:nth-child(2n) {
+				background-color: $border-color;
+			}
+
+			.patient-daten_entry:last-child {
+				border-bottom: 2px solid $primary;
+				border-width: 5px;
+			}
+
+
+		}
+	}
+
+}
+
+@media ( min-width : 1050px) {
+
+	header {
+		
+		.navbar-wrapper {
+
+			.navbar-items {
+				
+				.navbar-item {
+				
+				}
+		
+			}
+
+		}
+	
+	}
+}
+
+@media ( min-width : 768px) {
+
+	header {
+		
+		.navbar-wrapper {
+			justify-content: space-between;
+
+			.navbar-items {
+				justify-content: start;
+
+				.navbar-item {
+				
+				}
+		
+			}
+
+		}
+	
+	}
+}
+

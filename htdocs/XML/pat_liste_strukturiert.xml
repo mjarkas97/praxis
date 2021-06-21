@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<liste>
+	<patient  gebdatum="25.12.1982">
+		<name>Bär</name>
+		<vorname>Panda</vorname>	
+		<strasse>Morgenweg</strasse>
+		<hausnummer>76</hausnummer>
+		<ort plz="89233">Neu-Ulm</ort>
+		<telefonnummer>0731456345</telefonnummer>
+		<mobilnummer>0176652425374859947</mobilnummer>
+		<emailadresse>p.baer@gmy.de</emailadresse>
+	</patient>
+	<patient  gebdatum="13.09.1995">
+		<name>Dansing</name>
+		<vorname>Dörte</vorname>
+		<strasse>Weckengasse</strasse>
+		<hausnummer>100</hausnummer>
+		<ort plz="86179">Augsburg</ort>
+		<telefonnummer>08218765465</telefonnummer>
+		<mobilnummer>015120000457823233</mobilnummer>
+		<emailadresse>dörte@wäb.de</emailadresse>
+	</patient>
+	<patient>
+		<name>Ohm</name>
+		<vorname>Tom</vorname>
+		<strasse>Im Spannfeld </strasse>
+		<hausnummer>13</hausnummer>
+		<ort plz="80331">München</ort>
+		<telefonnummer>0893426513343442</telefonnummer>
+		<mobilnummer>0132987363557383993</mobilnummer>
+		<emailadresse>tom@family.de</emailadresse>
+		<gebdatum>11.11.1999</gebdatum>
+	</patient>
+	<patient gebdatum="11.5.1964">
+		<name>Kandella</name>
+		<vorname>Stella</vorname>
+		<strasse>Berlinger Ring</strasse>
+		<hausnummer>11</hausnummer>
+		<ort plz="87564">Senden</ort>
+		<telefonnummer>073217654362</telefonnummer>
+		<mobilnummer></mobilnummer>
+		<emailadresse>stellakandella@onlein.de</emailadresse>
+	</patient>
+	<patient gebdatum="17.06.1934">
+		<name>Ampere</name>
+		<vorname>Pierre</vorname>
+		<strasse>Am Lichtbogen </strasse>
+		<hausnummer>13</hausnummer>
+		<ort plz="87564">Aufheim</ort>
+		<telefonnummer>073217654362</telefonnummer>
+		<mobilnummer></mobilnummer>
+		<emailadresse>ampe@jaheu.de</emailadresse>
+	</patient>
+		<patient gebdatum="01.01.2000">
+		<name>Meter</name>
+		<vorname>Peter</vorname>
+		<strasse> Zollstrasse </strasse>
+		<hausnummer>117/s</hausnummer>
+		<ort plz="65434">Langstadt</ort>
+		<telefonnummer>02217654455</telefonnummer>
+		<mobilnummer></mobilnummer>
+		<emailadresse>peme@t-offline.de</emailadresse>
+	</patient>
+</liste>

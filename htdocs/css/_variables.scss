@@ -1,0 +1,22 @@
+$white:    	 #fff    !default;
+$black:      #000    !default;
+$yellow:     #ffc107 !default;
+$green:      #28a745 !default; 
+$red:          #dc3545 !default;  
+
+$headers:         #7A7A7A  !default;
+
+$primary:    #1c6ca1;
+$primary-hover: darken($primary, 5);
+
+$transition: all 2s ease-in-out;
+
+$text-muted: #6c757d !important;
+
+$background-color: #EFEFEF; 
+$border-color: #EFEFEF;
+
+$alert-danger-background: #f8d7da;
+$alert-danger-border: #721c24;
+
+$box-shadow: 0px 2px 10px rgba(0, 0, 0, 0.2);

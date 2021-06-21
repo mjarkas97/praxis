@@ -1,0 +1,57 @@
+
+<div class="patient-daten d-flex flex-column my-5">
+
+    <div class="d-flex flex-row justify-content-between mb-3">
+    
+        {{#entries_names}}
+            <div class="underline-primary w-100 text-center">{{{.}}}</div>
+        {{/entries_names}}
+
+        
+    </div>
+
+    {{#entries}}
+
+        <div class="d-flex flex-row position-relative">
+
+            <div class="patient-daten_entry d-flex px-0 w-100 flex-row justify-content-between">
+        
+                <div class="w-100 text-center">{{date}}</div>
+                <div class="w-100 text-center">{{weight}}</div>
+                <div class="w-100 text-center">{{bloodpressure_systolic}}</div>
+                <div class="w-100 text-center">{{bloodpressure_diastolic}}</div>
+                <div class="w-100 text-center">{{puls}}</div>
+                <div class="w-100 text-center">{{status}}</div>
+                <div class="w-100 text-center text-muted small">
+                    <div class="bmi-stripe">
+                        <div class="bmi-stripe-pointer">
+                            <svg style="width:24px; height:24px; left:calc({{bmi}}px * 3.38); " viewBox="0 0 24 24">
+                                <path fill="currentColor" d="M7,15L12,10L17,15H7Z" />
+                            </svg>
+                            <br>  {{bmi}} ( {{bmi_evaluate}} )
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+            
+            <a class="icon-arrow btn btn-primary btn-edit-entry" href="dashboard.php?uid={{patient_id}}&edit=true&e_id={{entry_id}}">
+                <svg xmlns="http://www.w3.org/2000/svg" height="100%" viewBox="0 0 24 24" width="100%">
+                    <path d="M0 0h24v24H0V0z" fill="none" />
+                    <path d="M14.06 9.02l.92.92L5.92 19H5v-.92l9.06-9.06M17.66 3c-.25 0-.51.1-.7.29l-1.83 1.83 3.75 3.75 1.83-1.83c.39-.39.39-1.02 0-1.41l-2.34-2.34c-.2-.2-.45-.29-.71-.29zm-3.6 3.19L3 17.25V21h3.75L17.81 9.94l-3.75-3.75z" />
+                </svg>
+            </a>
+        
+        </div>
+     
+    {{/entries}}
+
+    {{^entries}}
+
+        <div class="d-flex flex-row justify-content-center mt-5 p-3 alert alert-primary" role="alert">
+            Es sind keine Einträge noch vorhanden.   
+        </div>
+
+    {{/entries}}
+
+</div>

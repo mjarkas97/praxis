@@ -1,0 +1,32 @@
+<div class="dashboard col-12 card p-5 ">
+      
+      <h2 class="text-muted">Dashboard</h2>
+
+
+      <div class="dashboard card-body">
+
+        
+        {{#isDoctor}}
+
+         {{> dashboard_doctor }}
+
+        {{/isDoctor}}
+
+
+        {{#isAssistent}}
+
+         {{> dashboard_assistent }}
+
+        {{/isAssistent}}
+
+
+        {{#isPatient}}
+
+         {{> dashboard_patient }}
+
+        {{/isPatient}}
+
+
+      </div>
+
+</div>

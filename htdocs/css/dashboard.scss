@@ -1,0 +1,90 @@
+.dashboard {
+    
+		.patient-daten {
+			
+			margin-top: 1em;
+			
+			.patient-daten_entry {
+                
+				padding-top: 1em !important;
+				padding-bottom: 1em !important;
+				border-bottom: 1px solid $border-color;
+                flex: 0 0 100%;
+
+				&:hover {
+					background-color: $border-color;
+				}
+				
+				
+				.patient-daten_entry_edit {
+					overflow: hidden;
+				}
+
+			}
+            
+            .patient-entry {
+
+                
+                color: $black;
+                &:hover {
+                    text-decoration: none;
+                }
+
+            }
+
+
+            .btn-edit-entry {
+                
+                fill: $primary;
+                width: 42px;
+                height: 42px;
+                padding: 0.3em;
+                margin: auto;
+                background-color: $white;
+                border-color: $white;
+                border-radius: 50%;
+                position: absolute;
+                right: 0;
+                transform: translate(100%,10%);
+
+                &:hover {
+                    
+                    background-color: $primary;
+
+                    > svg{
+                        fill:$white;
+                    }   
+                }
+
+                > svg {
+                    fill: $primary;
+                }
+
+            }
+                
+		}
+
+
+
+        .profile-logo {
+
+            cursor: pointer;
+            
+            > svg  {
+                
+                fill: darken($background-color, 10);
+                transition: all .2s linear;
+
+                &:hover{
+                    transform: scale(1.1);
+                    fill: darken($background-color, 15);
+                }
+           } 
+           
+        }
+}
+
+
+.bmi {
+    flex: 0 0 13%;
+}

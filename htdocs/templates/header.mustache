@@ -1,0 +1,31 @@
+<header>
+	
+	{{#navbar}}
+		
+		<div class="card navbar-wrapper col-12">
+
+			<a class="navbar-header-link" href="index.php">
+				<h2>
+					Praxis Dr. Jungbrunnen
+				</h2>
+			</a>
+
+			{{#hasItems}}
+
+					<ul class="navbar-items">
+							{{#items}}
+								{{#isVisible}}
+									<li class="navbar-item">
+										<a class="navbar-item-link" href="{{link}}"> {{name}}</a>
+									</li>
+								{{/isVisible}}
+							{{/items}}
+					</ul>
+			
+			{{/hasItems}}
+		
+		</div>
+	
+	{{/navbar}}
+
+</header>

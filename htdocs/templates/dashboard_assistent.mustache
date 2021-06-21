@@ -1,0 +1,87 @@
+
+{{#showMainDashboard}}
+
+<div class="patient-daten d-flex flex-column my-5">
+
+    <div class="d-flex flex-row justify-content-between mb-3">
+    
+        {{#entries_names}}
+            <div class="underline-primary w-100 text-center">{{{.}}}</div>
+        {{/entries_names}}
+
+        
+    </div>
+
+    {{#patients}}
+                                               
+        <a class="patient-entry" href="dashboard.php?uid={{user_id}}">
+
+
+            <div class="d-flex flex-row">
+
+                <div class="patient-daten_entry d-flex px-0 w-100 flex-row justify-content-between  {{#AlertPatient}} alert alert-danger {{/AlertPatient}}">
+            
+                     <div class="w-100 text-center">{{date}}</div>
+                    <div class="w-100 text-center">{{last_name}}</div>
+                    <div class="w-100 text-center">{{first_name}}</div>
+                    <div class="w-100 text-center">{{phone}}</div>
+                    <div class="w-100 text-center">{{mail}}</div>
+
+                </div>
+        
+            </div>
+            
+        </a>
+
+    {{/patients}}
+
+
+    {{^patients}}
+
+        <div class="d-flex flex-row justify-content-center mt-5 p-3 alert alert-primary" role="alert">
+            Es sind keine Patienten noch vorhanden.   
+        </div>
+
+    {{/patients}}   
+
+</div>
+
+{{/showMainDashboard}}
+
+{{#showPatientDashboard}}
+    
+        {{#PatientData}}
+            
+            <div class="my-3 py-3">
+
+                <h2 class=" text-muted">
+                    {{#first_name}} {{{.}}} {{/first_name}} 
+                    {{#last_name}} {{{.}}} {{/last_name}}
+                </h2>
+    
+                <p><strong>Rolle:</strong>{{#role}} {{{.}}} {{/role}}</p>
+
+            </div>
+
+        {{/PatientData}}
+
+        <div class="d-flex flex-row justify-content-between pb-4">
+                
+                {{>dashboard_navigation}}
+
+        </div>
+
+        {{#AlertPatient}}
+
+            <div class="alert alert-danger">
+                Hinweis! Patient hat innerhalb der letzten 5 Tagen keine Werte mehr eingetragen.
+            </div>
+
+        {{/AlertPatient}}
+
+        {{>dashboard_patient}}
+
+
+{{/showPatientDashboard}}
+
+

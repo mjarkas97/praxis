@@ -1,0 +1,23 @@
+ <!-- Login -->
+<div class="loginform-container card mx-auto">
+    
+    <div class="loginform col-12 col-md-6">
+        <form action="/classes/check_login.php" method="post">
+        
+            <h3> Willkommen </h3>
+            
+            <?php 
+                if( isset($_GET['error']) ) { 
+                    echo getErrorMessage($_GET['error']); 
+                }
+            ?>
+            
+            <input type="text" name="username" placeholder="Username"/>
+            <input type="password" name="password" placeholder="Password"/>
+            <input class="btn btn-priamary" type="submit" value="Anmelden"/>
+            <a class="forgot-password" href="mailto:admin@mail.dev">Passwort vergessen?</a>
+        
+        </form>
+    </div>
+
+</div>

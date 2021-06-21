@@ -1,0 +1,30 @@
+.home {
+
+    min-height: 600px;
+    margin-bottom: 1em;
+	padding: 3rem;
+    box-shadow: $box-shadow;
+    border-radius: 0;
+
+    .home-row {
+
+        padding-top: 2rem;
+    
+        .list-group-item-action {
+            border-radius: 0 !important;
+            background-color: unset;
+            border-left: 0;
+            border-right: 0;
+        }
+        
+        .list-group-item-action.active {
+            background-color: $primary;
+            border-color: $primary;
+            
+            &:hover {
+                background-color: $primary-hover;
+            }
+        }
+        
+    }
+}

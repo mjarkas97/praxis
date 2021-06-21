@@ -1,0 +1,28 @@
+{
+	"navbar": [
+		{
+			"name": "Home",
+			"link": "index.php"
+		},
+		{
+			"name": "Dashboard",
+			"link": "dashboard.php"
+		},
+		{
+			"name": "Account",
+			"link": "account.php"
+		},
+		{
+			"name": "Help",
+			"link": "help.php"
+		},
+		{
+			"name": "Log Out",
+			"link": "logout.php"
+		},
+		{
+			"name": "Log In",
+			"link": "login.php"
+		}
+	]
+}
